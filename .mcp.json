@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pepesto": {
+      "command": "npx",
+      "args": ["-y", "@pepesto/pepesto-mcp"],
+      "env": {
+        "PEPESTO_API_KEY": "${PEPESTO_API_KEY:-}"
+      }
+    }
+  }
+}
